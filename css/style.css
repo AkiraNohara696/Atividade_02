@@ -1,0 +1,112 @@
+*{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+
+  background-color: black;
+  color: white;
+  height: 100px;
+  text-align: center;
+  font-size: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+}
+
+nav{
+
+  font-size: 30px;
+  height: 50px;
+  background-color: blue;
+  color:white;
+
+}
+
+#lateral{
+  float: left;
+  width: 25.00%;
+  background-color: bisque;
+  height: 600px;
+  text-align: center;
+  font-size: 30px;
+}
+
+section{
+  float: left;
+  width: 49.99%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: pink;
+  height: 600px;
+  font-size: 30px;
+  gap: 10px;
+  color: white;
+}
+
+section header{
+  background-color: white;
+  color: #000;
+  width: 80%;
+  height: 50px;
+  font-size: 20px;
+}
+
+section div{
+
+  background-color: chocolate;
+  width: 80%;
+  height: 200px;
+  text-align: center;
+
+}
+
+section p{
+
+  background-color: aqua;
+  width: 80%;
+  font-size: 20px;
+  height: 100px;
+
+}
+
+section #arrumar{
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background-color: transparent;
+
+}
+
+section #arrumar div{
+
+  width: 33.22%;
+  background-color: gray;
+  height: 100px;
+
+}
+
+aside{
+  float: left;
+  width: 25.00%;
+  background-color: purple;
+  height: 600px;
+  text-align: center;
+  font-size: 30px;
+  color: white;
+}
+
+footer{
+  background-color: #000;
+  clear: left;
+  height: 50px;
+  color: white;
+  font-size: 30px;
+  text-align: center;
+}
